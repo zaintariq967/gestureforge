@@ -72,11 +72,7 @@ Drop your screenshots into `docs/screenshots/` using the filenames below (or upd
 
 | Live HUD & Hand Tracking | Mouse Control / Active Region |
 | :---: | :---: |
-| ![GestureForge Live HUD](docs/screenshots/hud_live.png) | ![Active Region Mapping](docs/screenshots/mouse_mode.png) |
-
-| Gesture Architecture / Pipeline | Demo GIF (Coming in Phase 9) |
-| :---: | :---: |
-| ![Pipeline Overview](docs/screenshots/pipeline.png) | ![Demo Recording](docs/screenshots/demo.gif) |
+| ![GestureForge Live HUD](docs/screenshots/s1.png) | ![Active Region Mapping](docs/screenshots/s2.png) |
 
 > See [docs/gestures_and_working.md](docs/gestures_and_working.md) for a complete gesture-to-action reference.
 
