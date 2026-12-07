@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=69.0.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "gestureforge"
+version = "0.1.0"
+description = "Personal, trainable hand and body gesture controller powered by MediaPipe Tasks and ONNX Runtime."
+readme = "README.md"
+requires-python = ">=3.10,<3.13"
+license = {text = "MIT"}
+dependencies = [
+    "mediapipe==0.10.21",
+    "opencv-contrib-python==4.11.0.86",
+    "numpy==1.26.4",
+    "pynput==1.8.2",
+    "PyYAML==6.0.4",
+    "certifi==2026.11.20",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest==9.2.0",
+]
+
+[project.scripts]
+gestureforge = "gestureforge.app:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
